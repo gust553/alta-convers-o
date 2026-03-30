@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: radial-gradient(circle at top, #111, #000);
+  color: white;
+  scroll-behavior: smooth;
+}
+
+.glow {
+  box-shadow: 0 0 30px rgba(255,215,0,0.5);
+}
